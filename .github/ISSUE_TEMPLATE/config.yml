@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: General questions and discussions
+    url: https://github.com/welaxxx/WDM-Support/discussions
+    about: Ask usage questions, share feedback, and discuss ideas.
+  - name: Private purchase and licence support
+    url: mailto:info@welaxxx.com
+    about: Contact Welaxxx privately for licence, delivery, receipt, or refund questions.
+  - name: WDM website
+    url: https://welaxxx.com/wdm.html
+    about: Download WDM, read product information, and view pricing.
