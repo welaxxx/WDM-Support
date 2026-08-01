@@ -1,0 +1,71 @@
+name: Website compatibility
+description: Report a website that no longer works correctly with WDM.
+title: "[Website] "
+labels: ["website-compatibility", "needs-triage"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Report only content you own or are authorized to download. Do not post private media URLs, cookies, passwords, or account details.
+
+  - type: input
+    id: domain
+    attributes:
+      label: Website domain
+      placeholder: "example.com"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: media
+    attributes:
+      label: Download type
+      options:
+        - Video
+        - Audio / MP3
+        - File
+        - Image
+        - Social post media
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and version
+      placeholder: "Firefox 128"
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: WDM version
+      placeholder: "1.0"
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Open the website\n2. Click the WDM button\n3. ..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: authorization
+    attributes:
+      label: Authorization
+      options:
+        - label: The report concerns content I own or am authorized to download.
+          required: true
