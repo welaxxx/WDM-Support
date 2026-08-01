@@ -1,0 +1,91 @@
+name: Browser extension issue
+description: Report a problem with the WDM extension for Firefox or Chromium browsers.
+title: "[Extension] "
+labels: ["browser-extension", "needs-triage"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please do not include licence keys, passwords, cookies, private links, or personal account information.
+
+  - type: dropdown
+    id: extension
+    attributes:
+      label: Extension version
+      options:
+        - Firefox
+        - Chromium / Chrome
+        - Microsoft Edge
+        - Other Chromium browser
+    validations:
+      required: true
+
+  - type: input
+    id: browser
+    attributes:
+      label: Browser name and version
+      placeholder: "Firefox 141 or Microsoft Edge 150"
+    validations:
+      required: true
+
+  - type: input
+    id: wdm
+    attributes:
+      label: WDM version
+      placeholder: "1.0"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: problem
+    attributes:
+      label: Problem area
+      options:
+        - Extension cannot connect to WDM
+        - WDM button does not appear
+        - Video or audio is not detected
+        - Image download problem
+        - Social-post download problem
+        - Popup or settings problem
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Open the website\n2. Click the WDM extension\n3. ..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshot or screen recording
+      description: Remove personal information before uploading.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Confirmation
+      options:
+        - label: I searched existing issues for the same problem.
+          required: true
+        - label: I removed private information and licence data.
+          required: true
