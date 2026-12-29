@@ -1,5 +1,5 @@
 name: Browser extension issue
-description: Report a problem with the WDM extension for Firefox or Chromium browsers.
+description: Report a problem with the WDM extension across Safari, Chromium, Firefox, or Opera.
 title: "[Extension] "
 labels: ["browser-extension", "needs-triage"]
 
@@ -12,28 +12,31 @@ body:
   - type: dropdown
     id: extension
     attributes:
-      label: Extension version
+      label: Browser / Extension
       options:
-        - Firefox
-        - Chromium / Chrome
+        - Safari (Built-in WDM Extension)
+        - Google Chrome (Chrome Web Store)
         - Microsoft Edge
-        - Other Chromium browser
+        - Brave / Arc / Other Chromium browser
+        - Firefox / Zen / LibreWolf
+        - Opera / Opera GX
+        - WDM Browser (Built-in)
     validations:
       required: true
 
   - type: input
     id: browser
     attributes:
-      label: Browser name and version
-      placeholder: "Firefox 141 or Microsoft Edge 150"
+      label: Browser and extension version
+      placeholder: "Chrome 135 · WDM Extension 3.2.1"
     validations:
       required: true
 
   - type: input
     id: wdm
     attributes:
-      label: WDM version
-      placeholder: "1.0"
+      label: WDM desktop version
+      placeholder: "3.2.1"
     validations:
       required: true
 
@@ -42,12 +45,12 @@ body:
     attributes:
       label: Problem area
       options:
-        - Extension cannot connect to WDM
-        - WDM button does not appear
-        - Video or audio is not detected
-        - Image download problem
-        - Social-post download problem
-        - Popup or settings problem
+        - Extension cannot connect to WDM desktop app
+        - WDM video overlay button does not appear
+        - Video or audio stream is not detected
+        - File download or Google Takeout handoff problem
+        - Image or gallery download problem
+        - Popup theme / settings / accent sync issue
         - Other
     validations:
       required: true

@@ -13,7 +13,7 @@ body:
     id: problem
     attributes:
       label: What problem would this solve?
-      description: Explain what is difficult or missing in the current version.
+      description: Explain what is difficult or missing in WDM 3.2.1.
     validations:
       required: true
 
@@ -30,14 +30,15 @@ body:
     attributes:
       label: Feature area
       options:
-        - Download management
+        - Download management & Speed engine
         - Browser extension
-        - Video or audio
-        - Images or social posts
-        - Torrents
-        - User interface
-        - Settings
-        - Performance
+        - Media Library & Player
+        - WDM Studio & AI Tools
+        - Torrents & Debrid
+        - WDM Connect & Remote
+        - Cloud & NAS Drives
+        - User interface & Settings
+        - Windows / Android editions
         - Other
     validations:
       required: true
