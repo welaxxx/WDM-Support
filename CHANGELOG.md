@@ -5,6 +5,16 @@
 
 ---
 
+## 3.2.2 — Reboot-Safe APFS File Identity, VPN-Proof Bridge, Glass Browser & iPhone Live Transfer *(2026-12-30)*
+
+- **Reboot-Safe & CleanMyMac-Safe File Persistence (*Downloads, Media Library, Converter & Folder Watcher*):** Upgraded file & directory identity from ephemeral macOS APFS device numbers (`st_dev`) to permanent **APFS Volume UUID + File ID (`volumeUUID + inode`)** with automatic background migration of existing 3.2.1 records, OneDrive/iCloud hydration protection, and `LibraryThumbnails` relocated from `~/Library/Caches` into `~/Library/Application Support/WDM/LibraryThumbnails`.
+- **VPN & Proxy-Proof Browser Bridge + Opera Air Support:** Hardened `wdm-native-host` with a dedicated proxy-free loopback session (`connectionProxyDictionary = [:]`) and smart timeout fallback across all extensions (`v3.2.2`) so external VPNs and system proxies never disrupt Opera/Chromium/Firefox connections, plus added Native Messaging & detection for **Opera Air** and **Opera Crypto**.
+- **Instant Safari `✓ Included` Status:** *Settings → Browser* now verifies the bundled Apple-signed Safari extension synchronously on frame one with zero delay.
+- **WDM Browser Start Page — Liquid Glass Polish:** Added translucent native macOS vibrancy to the built-in WDM Browser start page in both Dark & Light themes (honoring Solid mode).
+- **Butter-Smooth Multi-Download Performance:** Added in-memory artwork & decoded thumbnail caches, coalesced background download-state persistence, removed scroll-fighting & per-row formatter allocations during live progress ticks, and guarded open glass context menus.
+- **WDM Remote iOS Live Transfer Progress (`/save`):** Added a local Wi-Fi transfer card with real-time `%`, `MB/s`, ETA, and one-tap **Save to Photos / Files** on iPhone/iPad, eliminating the iOS PWA blank screen.
+- **Unified Browser Extensions v3.2.2:** Synchronized Safari (built-in), Chrome Web Store, Firefox Add-ons (AMO), Opera Add-ons, and standalone website ZIPs to **v3.2.2**.
+
 ## 3.2.1 — Offline Artworks, Browser Install Hub & Player Settings Upgrade *(2026-12-28)*
 
 - **100% Offline Built-In 304 File-Type Artworks:** Bundled all 304 Retina WebP file-type artworks directly inside signed `WDM.app` (`~6.4 MB`) for instant artwork rendering on fresh Intel and Apple Silicon installs with zero server dependency.
