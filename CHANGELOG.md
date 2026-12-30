@@ -5,9 +5,9 @@
 
 ---
 
-## 3.2.3 — Unified Animated Section Headers, Media Library & Settings Polish & Instant Click Extensions *(2026-12-30)*
+## 3.2.3 — Crisp Header Alignment, Media Library & Settings Polish & Instant Click Extensions *(2026-12-30)*
 
-- **Unified Animated Header Icons (*Downloads, Active downloads, Completed & Torrents*):** Added floating transparent vector icons matching the Sidebar beside every Downloads section header, aligned vertically with the Toolbar and download cards below, with matching Sidebar icon animations on entry and route switch.
+- **Pixel-Perfect Header Alignment (*Downloads, Active downloads, Completed, Torrents & Settings*):** Aligned every Downloads section header flush with the Toolbar and download cards below, and aligned the Settings header flush with the 9-tab bar, Search bar, and Settings cards below.
 - **Media Library Header Animation & `+ Add media` Polish:** Fixed the **Media Library** header icon so its staggered book-spine motion plays smoothly on every entry, and removed the unnecessary trailing ellipsis (`…`) from **`+ Add media`** across all supported locales.
 - **Settings Precision (*Browser Extensions & Debrid Services*):** Unified right-column widths for `Refresh`, `✓ Included`, `Coming soon`, and `Install` in *Settings → Browser*, and matched the `13pt` semibold typography of all four provider rows (`Real-Debrid`, `AllDebrid`, `TorBox`, `Premiumize`) in *Settings → Downloads*.
 - **Browser Companion Extensions v3.2.3:** Upgraded Safari (built-in), Chrome Web Store, Firefox Add-ons (AMO), Opera Add-ons, and standalone website ZIPs to **v3.2.3**, adding fast direct-link click pre-interception in Chromium, Firefox, and Opera when WDM is connected (zero browser download shelf flash on direct files, with inline PDF/image viewing and fallback preserved).
