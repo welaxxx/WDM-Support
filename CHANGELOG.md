@@ -4,7 +4,7 @@
 - **Continuous Playback on `← Back to library` + Card Controls:** Returning to Media Library while playing keeps playback running seamlessly in the Floating Mini Player, with live `Playing` / `Paused` and theme-accent `Stop` buttons on the card in both Grid & List views.
 - **Quick `Drop Zone` Toggle in Main Sidebar:** Transparent animated corner-bracket Drop Zone button directly below `Collapse sidebar` (Expanded & Compact modes) synced with Settings, Menu Bar, and shortcuts.
 - **Toggle Video Download Button (*Settings → Browser*):** Added `Show video download button on web pages` inside the Browser Extensions card, synced live across WDM Built-in Browser and all 4 companion extensions (`v3.5.0`).
-- **SHA-256 (`WDM-3.5.0-Universal.dmg`):** `c658ebc49b8ae0b5032b41d86ef233ae9c77e9f4d20c101f4c51b77da4c7cf8c`
+- **SHA-256 (`WDM-3.5.0-Universal.dmg`):** `6d9af07035c51fa04c428caa11106ee195d60be1772406e7035393e91c393cd6`
 
 # WDM Changelog
 
