@@ -5,6 +5,13 @@
 
 ---
 
+## 3.2.3 — Unified Animated Section Headers, Media Library & Settings Polish & Instant Click Extensions *(2026-12-30)*
+
+- **Unified Animated Header Icons (*Downloads, Active downloads, Completed & Torrents*):** Added floating transparent vector icons matching the Sidebar beside every Downloads section header, aligned vertically with the Toolbar and download cards below, with matching Sidebar icon animations on entry and route switch.
+- **Media Library Header Animation & `+ Add media` Polish:** Fixed the **Media Library** header icon so its staggered book-spine motion plays smoothly on every entry, and removed the unnecessary trailing ellipsis (`…`) from **`+ Add media`** across all supported locales.
+- **Settings Precision (*Browser Extensions & Debrid Services*):** Unified right-column widths for `Refresh`, `✓ Included`, `Coming soon`, and `Install` in *Settings → Browser*, and matched the `13pt` semibold typography of all four provider rows (`Real-Debrid`, `AllDebrid`, `TorBox`, `Premiumize`) in *Settings → Downloads*.
+- **Browser Companion Extensions v3.2.3:** Upgraded Safari (built-in), Chrome Web Store, Firefox Add-ons (AMO), Opera Add-ons, and standalone website ZIPs to **v3.2.3**, adding fast direct-link click pre-interception in Chromium, Firefox, and Opera when WDM is connected (zero browser download shelf flash on direct files, with inline PDF/image viewing and fallback preserved).
+
 ## 3.2.2 — Reboot-Safe APFS File Identity, VPN-Proof Bridge, Glass Browser & iPhone Live Transfer *(2026-12-30)*
 
 - **Reboot-Safe & CleanMyMac-Safe File Persistence (*Downloads, Media Library, Converter & Folder Watcher*):** Upgraded file & directory identity from ephemeral macOS APFS device numbers (`st_dev`) to permanent **APFS Volume UUID + File ID (`volumeUUID + inode`)** with automatic background migration of existing 3.2.1 records, OneDrive/iCloud hydration protection, and `LibraryThumbnails` relocated from `~/Library/Caches` into `~/Library/Application Support/WDM/LibraryThumbnails`.
