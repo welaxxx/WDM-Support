@@ -16,7 +16,7 @@ Official public support, changelog, and issue tracker for **WDM — Welaxxx Down
 
 ## Latest Release: WDM 3.2.3 for macOS (Apple Silicon & Intel)
 
-- **Unified Animated Section Header Icons:** Floating transparent vector icons matching the Sidebar beside **Downloads**, **Active downloads**, **Completed**, and **Torrents**, vertically aligned with the Toolbar below and animating identically to the Sidebar on view switch.
+- **Pixel-Perfect Header Alignment:** Aligned **Downloads**, **Active downloads**, **Completed**, and **Torrents** titles flush with the Toolbar and download cards below, and aligned **Settings** flush with the 9-tab navigation bar and cards below.
 - **Media Library Animation & Button Polish:** Fixed the **Media Library** header book-spine motion on every entry and cleaned up **`+ Add media`** across all locales by removing the trailing ellipsis.
 - **Settings Visual Precision:** Pixel-aligned right-column controls (`Refresh`, `✓ Included`, `Coming soon`, `Install`) in *Settings → Browser* and unified `13pt` semibold provider typography (`Real-Debrid`, `AllDebrid`, `TorBox`, `Premiumize`) in *Settings → Downloads*.
 - **Browser Companion Extensions v3.2.3:** Added instant direct-link click pre-interception in Chromium, Firefox, and Opera when WDM is connected (zero browser download flash on direct files while keeping inline PDF/image viewing intact).
