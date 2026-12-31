@@ -1,3 +1,9 @@
+## v3.5.1 (2026-12-31)
+
+- **One-Click `Watch` in Download Progress Window:** Stream active video, audio, and torrent downloads live in WDM Player right beside Pause (`WDMActiveDownloadStreamer`).
+- **Sidebar `Drop Zone` Polish & Interface Sounds:** Removed permanent selected border when Drop Zone is active (hover highlight + glowing pulsing dot only) and wired native UI open/close sounds across Drop Zone, Watch, and Media Library card controls.
+- **Companion Browser Extensions v3.5.1.1:** Added instant `.msp` direct click capture and `350ms` `wdmFilenameWaitersR5` event waiter for faster Confirmation dialog on redirected links (with VPN-proof loopback fallback preserved).
+
 ## v3.5.0 — December 31, 2026 (macOS Universal · Build 4500)
 
 - **Liquid Glass `AirPlay & Playback Devices` Menu:** Frosted native glass picker displaying `This Mac · Selected / Local Hardware Playback`, live-discovered LAN receivers (`AirPlay`, `Chromecast`, `DLNA`) with clean IP badges & virtual-bridge deduplication, `Refresh devices`, and `Apple AirPlay Picker…`.
