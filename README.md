@@ -46,6 +46,8 @@ Official public support, changelog, and issue tracker for **WDM — Welaxxx Down
 - **Full Release Notes:** https://welaxxx.com/wdm-release-notes.html
 - **Chrome Web Store (v3.6.1):** https://chromewebstore.google.com/detail/wdm/ebonbhhlamblmfbflopmpdenoikpfibg
 - **Pricing & 25% OFF Launch Offer:** https://welaxxx.com/pricing.html
+- **Telegram Community Group:** https://t.me/Welaxxxdownloadmanager
+- **Discord Community Server:** https://discord.gg/NrDnYZ5bqn
 - **Private Support & Licensing:** [info@welaxxx.com](mailto:info@welaxxx.com)
 
 ---
