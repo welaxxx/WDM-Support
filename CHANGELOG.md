@@ -1,3 +1,17 @@
+## v3.6.1 — January 1, 2027 (macOS Universal · Windows x64 & ARM64 · Android Pro v4.0)
+
+- **Multi-Platform Synchronized Launch:** Released **WDM 3.6.1** across macOS Universal (Apple Silicon & Intel, Build 4601), Windows 10/11 (x64 & ARM64), and **WDM for Android Pro v4.0** under one Universal Cross-Platform Licence.
+- **Engineered Watch While Downloading (Zero Delay · Guaranteed Audio):** Overhauled live playback powered by **WDM Engine** with instant split A/V companion pairing, sub-millisecond MP4 box inspection, codec guarding, and verified AAC-LC Stereo 48 kHz live HLS.
+- **Unified 5-Slot Download Rail & Aligned `Add download`:** Identical 5-slot action rail across every download state for razor-sharp progress bar alignment, plus cleanly centered `Add download` button.
+- **Redesigned Expandable `Media Info, Poster & Metadata`:** Clean filename header, collapsible `Technical details ▾` drawer, `Show in Finder` / `Show in Explorer`, `Open in WDM Studio`, direct poster `Change`, `Apply to File` embedded metadata writing, and draft-only `Cancel`.
+- **Audio Mini Player Scrubber, `Repeat` & Queue Auto-Advance:** Interactive seek scrubber and `Repeat` toggle in the Audio Mini Player / Automatic PiP panel, plus automatic queue advancement.
+- **Unified Frosted Glass, Full `KB/MB/GB` Units & Browser Extensions v3.6.1:** Harmonized frosted glass across all alerts & menus, full units on both sides of `Downloaded`, and synchronized v3.6.1 extensions (Chrome Web Store LIVE, Safari built-in, Firefox & Opera coming soon).
+- **SHA-256 Checksums:**
+  - `WDM-3.6.1-Universal.dmg`: `a8651a01712d57df6e9a2ebc388db688a17ca9e6ea46976000067ca22ef1367b`
+  - `WDM-3.6.1-Windows-x64-Setup.exe`: `b4ba237ff9b1d1b9528c0c9468800240b8f85926cd68c45153d892750e5d3b88`
+  - `WDM-3.6.1-Windows-arm64-Setup.exe`: `2c7431b77043132a807799ff254c4a36b43b119a5df0cbb545185a7264bb4c28`
+  - `WDM-Android-v4.0-Pro.apk`: `954f2d445dd5083538cd925ae1d7ef8525de5ed42f03e2e8ace327d2d41ef31f`
+
 ## v3.5.1 (2026-12-31)
 
 - **One-Click `Watch` in Download Progress Window:** Stream active video, audio, and torrent downloads live in WDM Player right beside Pause (`WDMActiveDownloadStreamer`).
@@ -70,3 +84,4 @@
 ## 1.0 — Initial Public Release
 
 - Apple Silicon and Intel Mac builds, browser companion extensions, resumable multi-stream downloads, video/audio capture, torrents & magnet links, speed controls, categories, notifications, 7-day trial, and lifetime licences.
+
