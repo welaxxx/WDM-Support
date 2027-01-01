@@ -2,64 +2,60 @@
   <img src="assets/wdm-icon.png" width="128" alt="WDM icon">
 </p>
 
-# WDM Support (v3.5.1)
+# WDM Support (v3.6.1)
 
-Official public support, changelog, and issue tracker for **WDM — Welaxxx Download Manager**.
+Official public support, changelog, and issue tracker for **WDM — Welaxxx Download Manager** across **macOS Universal**, **Windows PC (x64 & ARM64)**, and **Android Pro v4.0**.
 
 > **Closed-Source Proprietary Software:** WDM is commercial software owned by **Welaxxx Co.** This repository contains support templates, documentation, and changelogs only — it does **not** contain WDM source code and grants **no** licence to copy, redistribute, or reverse-engineer WDM.
 
 <p align="center">
-  <img src="assets/wdm-downloads-liquid-glass.png" width="88%" alt="WDM 3.5.1 Downloads — Liquid Glass">
+  <img src="assets/wdm-downloads-liquid-glass.png" width="88%" alt="WDM 3.6.1 Downloads — Liquid Glass">
 </p>
 
 ---
 
-## Latest Release: WDM 3.5.1 for macOS (Apple Silicon & Intel)
+## Latest Release: WDM 3.6.1 — macOS · Windows PC (x64 & ARM64) · Android Pro v4.0
 
-- **Pixel-Perfect Header Alignment:** Aligned **Downloads**, **Active downloads**, **Completed**, and **Torrents** titles flush with the Toolbar and download cards below, and aligned **Settings** flush with the 9-tab navigation bar and cards below.
-- **Media Library Animation & Button Polish:** Fixed the **Media Library** header book-spine motion on every entry and cleaned up **`+ Add media`** across all locales by removing the trailing ellipsis.
-- **Settings Visual Precision:** Pixel-aligned right-column controls (`Refresh`, `✓ Included`, `Coming soon`, `Install`) in *Settings → Browser* and unified `13pt` semibold provider typography (`Real-Debrid`, `AllDebrid`, `TorBox`, `Premiumize`) in *Settings → Downloads*.
-- **Browser Companion Extensions v3.5.1:** Added instant direct-link click pre-interception in Chromium, Firefox, and Opera when WDM is connected (zero browser download flash on direct files while keeping inline PDF/image viewing intact).
-
-- **Reboot-Safe & CleanMyMac-Safe APFS File Persistence:** Downloads, Media Library items, Converter files, Metadata Posters, and Folder Watchers lock to permanent macOS **APFS Volume UUID + File ID (`volumeUUID + inode`)** with OneDrive/iCloud hydration protection and `LibraryThumbnails` stored safely in `Application Support` — never showing *"File not found"* after Mac restarts or system cleaners.
-- **External VPN / Proxy-Proof Browser Bridge & Opera Air Support:** Hardened native loopback bridge (`connectionProxyDictionary = [:]`) + smart timeout fallback across all extensions (`v3.5.1`) so external VPNs & proxies never disrupt Opera/Chromium/Firefox connections, plus **Opera Air** & **Opera Crypto** support.
-- **Instant Safari `✓ Included` Status:** *Settings → Browser* detects the built-in Apple-signed Safari extension instantaneously on frame one.
-- **Liquid Glass WDM Browser Start Page:** Sleek translucent macOS vibrancy on the built-in WDM Browser start page in both Dark & Light modes.
-- **Butter-Smooth Multi-Download Engine:** In-memory artwork/thumbnail caches, coalesced background state persistence, zero scroll-fighting, and guarded context menus under heavy concurrent downloads.
-- **WDM Remote iPhone/iPad Live Transfer Progress (`/save`):** Dedicated local Wi-Fi transfer card with real-time `%`, speed (`MB/s`), ETA, and one-tap **Save to Photos / Files**.
-- **Built on WDM 3.2.1 / 3.2.0 / 3.1.0 Pro Features:** 100% Offline Built-In 304 Artworks, 100 GB–1 TB+ Hugging Face & Google Takeout Smart Recovery, Auto PiP & Floating Music Mini Player, WDM Studio (AI Tools, Converter & Editor), Debrid (Real-Debrid, AllDebrid, TorBox, Premiumize), `.dlc/.rsdf/.ccf/.metalink`, Pro BitTorrent + Sequential Streaming, Live Stream DVR, YouTube SponsorBlock, Snail Mode, Per-Site Proxy, Cloud & NAS Drives sync, and Floating Drop Zone.
+- **Multi-Platform Synchronized Launch:** WDM 3.6.1 is now live natively across **macOS 12+ Universal** (Apple Silicon & Intel, Apple-Notarized), **Windows 10/11 x64 & ARM64**, and **WDM for Android Pro v4.0** (48-hour free trial).
+- **Engineered Watch While Downloading (Zero Delay · Guaranteed Audio):** Overhauled live playback powered by **WDM Engine** with instant split A/V companion pairing, sub-millisecond MP4 box inspection, codec guarding, and verified AAC-LC Stereo 48 kHz live HLS.
+- **Unified 5-Slot Download Rail & Aligned `Add download`:** Identical 5-slot action rail across every download state (, , , , , ) for razor-sharp progress bar alignment, plus a cleanly centered  CTA.
+- **Redesigned Expandable `Media Info, Poster & Metadata`:** Clean filename header, collapsible  drawer,  / , , direct poster ,  embedded tag writing, and draft-only .
+- **Audio Mini Player Scrubber, `Repeat` & Queue Auto-Advance:** Interactive seek scrubber and  button inside the Audio Mini Player / Automatic PiP panel, with automatic queue advancement when Repeat is off.
+- **Unified Frosted Glass & Full `KB/MB/GB` Units:** Harmonized frosted glass across every alert, menu, and popover, full units on both sides of Download Progress , and compact Clean Media Library menu.
+- **Browser Companion Extensions v3.6.1:** Synchronized across **Safari** (built-in), **Chrome Web Store** (LIVE for Chrome, Edge, Brave, Arc & Vivaldi), and **Firefox / Opera** (store approvals coming soon, standalone v3.6.1 packages available).
 
 <p align="center">
-  <img src="assets/wdm-browser-liquid-glass.png" width="88%" alt="WDM 3.5.1 Built-in Browser — Liquid Glass">
+  <img src="assets/wdm-browser-liquid-glass.png" width="88%" alt="WDM Built-in Browser — Liquid Glass">
 </p>
 
 ---
 
-## Complimentary Bonus Gift: WDM for Android 🎁
+## Universal Cross-Platform Licence & Free Android Pro 🎁
 
-- **WDM for macOS** is available now, and **WDM for Windows** is **coming soon**.
-- Every customer who purchases an official **WDM Desktop licence** (**macOS** or upcoming **Windows**) receives **WDM for Android as a complimentary gift**!
-- **How to claim your Android gift:** Email **[info@welaxxx.com](mailto:info@welaxxx.com)** with your **WDM licence key** and **purchase receipt/invoice**, and we will send your private Android edition directly. *(For piracy and security protection, WDM for Android is never distributed publicly on GitHub).*
+- **One Universal Licence for BOTH macOS & Windows PC:** Never pay twice — one Desktop licence key activates WDM on both macOS and Windows PC.
+- **Free Android Pro Gift 🎁:** Every Desktop customer receives **WDM for Android Pro FREE** (Solo: 1 · Duo: 2 · Family: 5 Android devices), or try Android Pro standalone for 48 hours / $3.99 lifetime.
+- **1-Month Launch Offer (25% OFF through Jan 31, 2027):** Solo **$22.49** *(reg. $29.99)* · Duo **$35.99** *(reg. $47.99)* · Family **$59.99** *(reg. $79.99)* → https://welaxxx.com/pricing.html
+- **How to claim your free Android Pro activation:** Activate using your Desktop licence key or email **[info@welaxxx.com](mailto:info@welaxxx.com)** with your purchase receipt.
 
 ---
 
 ## Official Links
 
-- **Website:** https://welaxxx.com/wdm.html
-- **Release Notes:** https://welaxxx.com/wdm-release-notes.html
-- **Official macOS Installer & SHA-256 Checksums:** [`welaxxx/WDM-Releases`](https://github.com/welaxxx/WDM-Releases)
-- **Chrome Web Store (v3.5.1):** https://chromewebstore.google.com/detail/wdm/ebonbhhlamblmfbflopmpdenoikpfibg
-- **Purchase Licence:** https://welaxxx.com/pricing.html
-- **Private Support & Android Gift Claims:** [info@welaxxx.com](mailto:info@welaxxx.com)
+- **Official Website:** https://welaxxx.com/wdm.html
+- **Official Installers & SHA-256 Checksums (macOS · Windows x64/ARM64 · Android Pro):** [`welaxxx/WDM-Releases → v3.6.1`](https://github.com/welaxxx/WDM-Releases/releases/tag/v3.6.1)
+- **Full Release Notes:** https://welaxxx.com/wdm-release-notes.html
+- **Chrome Web Store (v3.6.1):** https://chromewebstore.google.com/detail/wdm/ebonbhhlamblmfbflopmpdenoikpfibg
+- **Pricing & 25% OFF Launch Offer:** https://welaxxx.com/pricing.html
+- **Private Support & Licensing:** [info@welaxxx.com](mailto:info@welaxxx.com)
 
 ---
 
 ## Before Opening an Issue
 
-1. Update to **WDM 3.5.1** (and browser extension **v3.5.1**).
+1. Update to **WDM 3.6.1** (and browser extension **v3.6.1**), and mention your platform (**macOS**, **Windows x64**, **Windows ARM64**, or **Android Pro v4.0**).
 2. Restart WDM and your browser, and check existing issues for duplicates.
 3. **Never post publicly:** licence keys, Gumroad receipts, passwords, cookies, authentication headers, personal download links, or private media URLs.
 
 See [COPYRIGHT.md](COPYRIGHT.md) and [SECURITY.md](SECURITY.md) for ownership and security policies.
 
-© 2026 Welaxxx Co. All rights reserved.
+© 2027 Welaxxx Co. All rights reserved.
