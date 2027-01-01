@@ -1,3 +1,15 @@
+## v3.6.2 — January 1, 2027 (macOS Universal · Windows x64 & ARM64 · Android Pro v4.0)
+
+- **Unified Active Frosted Glass on Capture Toasts:** Upgraded both `Download link detected` and `Added to Batch Download` floating alerts to match WDM's active frosted glass surface.
+- **Crisp Notification Chime for Batch & Clipboard Toasts:** Added subtle WDM alert sounds whenever `Added to Batch Download` appears and whenever `Download link detected` is shown (including on restore from Dock/Tray).
+- **Audio Mini Player Scrubber & `Repeat` Polish:** Fixed horizontal seek-bar dragging so scrubbing moves only the playhead without dragging the Mini Player window, and refined active `Repeat` to tint only the inner icon in the active theme accent color.
+- **Universal Cross-Platform Licensing & Windows Auto-Update:** Dedicated per-platform activation pools (macOS, Windows PC & Android Pro), native Windows auto-update feeds (`wdm-update-windows.json`), and synchronized v3.6.2 browser extensions.
+- **SHA-256 Checksums:**
+  - `WDM-3.6.2-Universal.dmg`: `be6d3d18e5807085b66623188b2bac4f29bb1b1319aa97a5d0d924af023d08a8`
+  - `WDM-3.6.2-Windows-x64-Setup.exe`: `5f4bfb2d646f391287f7664ba597124af53d53d38729838c6f9078c3f4f55bd6`
+  - `WDM-3.6.2-Windows-arm64-Setup.exe`: `6f72bf50d2ee4e2a3df4ad18e360a511ff3a5956a8c96f5f9c51af0d57ae5647`
+  - `WDM-Android-v4.0-Pro.apk`: `954f2d445dd5083538cd925ae1d7ef8525de5ed42f03e2e8ace327d2d41ef31f`
+
 ## v3.6.1 — January 1, 2027 (macOS Universal · Windows x64 & ARM64 · Android Pro v4.0)
 
 - **Multi-Platform Synchronized Launch:** Released **WDM 3.6.1** across macOS Universal (Apple Silicon & Intel, Build 4601), Windows 10/11 (x64 & ARM64), and **WDM for Android Pro v4.0** under one Universal Cross-Platform Licence.
