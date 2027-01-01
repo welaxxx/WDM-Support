@@ -18,10 +18,10 @@ Official public support, changelog, and issue tracker for **WDM — Welaxxx Down
 
 - **Multi-Platform Synchronized Launch:** WDM 3.6.1 is now live natively across **macOS 12+ Universal** (Apple Silicon & Intel, Apple-Notarized), **Windows 10/11 x64 & ARM64**, and **WDM for Android Pro v4.0** (48-hour free trial).
 - **Engineered Watch While Downloading (Zero Delay · Guaranteed Audio):** Overhauled live playback powered by **WDM Engine** with instant split A/V companion pairing, sub-millisecond MP4 box inspection, codec guarding, and verified AAC-LC Stereo 48 kHz live HLS.
-- **Unified 5-Slot Download Rail & Aligned `Add download`:** Identical 5-slot action rail across every download state (, , , , , ) for razor-sharp progress bar alignment, plus a cleanly centered  CTA.
-- **Redesigned Expandable `Media Info, Poster & Metadata`:** Clean filename header, collapsible  drawer,  / , , direct poster ,  embedded tag writing, and draft-only .
-- **Audio Mini Player Scrubber, `Repeat` & Queue Auto-Advance:** Interactive seek scrubber and  button inside the Audio Mini Player / Automatic PiP panel, with automatic queue advancement when Repeat is off.
-- **Unified Frosted Glass & Full `KB/MB/GB` Units:** Harmonized frosted glass across every alert, menu, and popover, full units on both sides of Download Progress , and compact Clean Media Library menu.
+- **Unified 5-Slot Download Rail & Aligned `Add download`:** Identical 5-slot action rail across every download state (`Completed`, `Downloading`, `Paused`, `Queued`, `Cancelled`, `Failed`) for razor-sharp progress bar alignment, plus a cleanly centered `Add download` CTA.
+- **Redesigned Expandable `Media Info, Poster & Metadata`:** Clean filename header, collapsible `Technical details ▾` drawer, `Show in Finder` / `Show in Explorer`, `Open in WDM Studio`, direct poster `Change`, `Apply to File` embedded tag writing, and draft-only `Cancel`.
+- **Audio Mini Player Scrubber, `Repeat` & Queue Auto-Advance:** Interactive seek scrubber and `Repeat` button inside the Audio Mini Player / Automatic PiP panel, with automatic queue advancement when Repeat is off.
+- **Unified Frosted Glass & Full `KB/MB/GB` Units:** Harmonized frosted glass across every alert, menu, and popover, full units on both sides of Download Progress `Downloaded`, and compact Clean Media Library menu.
 - **Browser Companion Extensions v3.6.1:** Synchronized across **Safari** (built-in), **Chrome Web Store** (LIVE for Chrome, Edge, Brave, Arc & Vivaldi), and **Firefox / Opera** (store approvals coming soon, standalone v3.6.1 packages available).
 
 <p align="center">
